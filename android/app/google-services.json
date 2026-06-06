@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "873985689613",
+    "project_id": "deenmate1",
+    "storage_bucket": "deenmate1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873985689613:android:e04d70e28d24da26306d44",
+        "android_client_info": {
+          "package_name": "com.example.deenmate1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "873985689613-5qk0eh53ev899ekno54diu4cr2cj77gj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_FtXQvbmc9B9_JBeVrbjZD06YBnyGUfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "873985689613-5qk0eh53ev899ekno54diu4cr2cj77gj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

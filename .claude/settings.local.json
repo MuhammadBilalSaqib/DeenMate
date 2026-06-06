@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills *)",
+      "Bash(python generate_docx.py)",
+      "Bash(flutter analyze *)"
+    ]
+  }
+}
